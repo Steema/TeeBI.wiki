@@ -10,14 +10,14 @@
 
  [High level](https://github.com/Steema/BI/wiki/highlevel)
 
- Features
+ Features:
 
   [Importing data](https://github.com/Steema/BI/wiki/importing)
   [Queries and Summaries](https://github.com/Steema/BI/wiki/queries)
   [Exporting](https://github.com/Steema/BI/wiki/exporting)
   [BIWeb server](https://github.com/Steema/BI/wiki/biweb)
 
- Visualization
+ Visualization:
 
   [Charts](https://github.com/Steema/BI/wiki/bichart) 
    
@@ -35,7 +35,7 @@
 
 ### Examples
 
-### Technical nodes
+### Technical notes
 
 [IDEs and packages](https://github.com/Steema/BI/wiki/technical)
  
