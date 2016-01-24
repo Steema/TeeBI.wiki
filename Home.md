@@ -5,14 +5,46 @@
 ## For developers:
 
 ### Starting Guide
- Introduction
+
+ [Introduction](https://github.com/Steema/BI/wiki/Starting-Guide)
+
+ [High level](https://github.com/Steema/BI/wiki/highlevel)
+
  Features
+
+  [Importing data](https://github.com/Steema/BI/wiki/importing)
+  [Queries and Summaries](https://github.com/Steema/BI/wiki/queries)
+  [Exporting](https://github.com/Steema/BI/wiki/exporting)
+  [BIWeb server](https://github.com/Steema/BI/wiki/biweb)
+
+ Visualization
+
+  [Charts](https://github.com/Steema/BI/wiki/bichart) 
+   
+ [Machine-Learning](https://github.com/Steema/BI/wiki/machine-learning)
+
+ [Statistics](https://github.com/Steema/BI/wiki/statistics)
+
+ [Low level](https://github.com/Steema/BI/wiki/lowlevel)
+ 
+  [Data Cursor](https://github.com/Steema/BI/wiki/datacursor)
+
+ [3rd party supported products](https://github.com/Steema/BI/wiki/3rd-party-supported-products)
   
 ### Tutorials
+
 ### Examples
+
+### Technical nodes
+
+[IDEs and packages](https://github.com/Steema/BI/wiki/technical)
+ 
 ### API Reference
+
  .Net
+
  Delphi
+
  Lazarus
 
 
