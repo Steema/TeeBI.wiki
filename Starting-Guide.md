@@ -2,7 +2,7 @@
 
 ### For Delphi and C++
 
-![](img/ide_header.png)
+![](https://github.com/Steema/BI/wiki/Starting-Guide/img/ide_header.png)
 
 ## What is TeeBI ?
 
@@ -34,5 +34,4 @@ TeeBI can be used in two different modes:
 The next section ("Low level") is an overview of the library base classes.
 
 If you want to skip programming, jump directly to High Level section.
-
 
