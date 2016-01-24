@@ -2,7 +2,7 @@
 
 ### For Delphi and C++
 
-![](https://github.com/Steema/BI/wiki/Starting-Guide/img/ide_header.png)
+![](https://github.com/Steema/BI/blob/master/docs/img/ide_header.png)
 
 ## What is TeeBI ?
 
@@ -28,10 +28,10 @@ Plugin classes are provided to choose your preferred 3rd party Grid control (Jvc
 
 TeeBI can be used in two different modes:
 
--Low level (just runtime support, no design-time)
--High level (design-time)
+-[Low level](https://github.com/Steema/BI/wiki/lowlevel) (just runtime support, no design-time)
+-[High level](https://github.com/Steema/BI/wiki/highlevel) (design-time)
 
-The next section ("Low level") is an overview of the library base classes.
+The "Low level" section is an overview of the library base classes.
 
 If you want to skip programming, jump directly to High Level section.
 
