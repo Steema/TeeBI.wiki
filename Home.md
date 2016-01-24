@@ -1,16 +1,16 @@
-Welcome to the SteeBI documentation
+# Welcome to the SteeBI documentation
 
-For data analysts
+## For data analysts
 
-For developers:
+## For developers:
 
-Starting Guide
+### Starting Guide
  Introduction
  Features
   
-Tutorials
-Examples
-API Reference
+### Tutorials
+### Examples
+### API Reference
  .Net
  Delphi
  Lazarus
