@@ -2,7 +2,7 @@
 
 ### For Delphi and C++
 
-![](img\ide_header.png)
+![](img/ide_header.png)
 
 ## What is TeeBI ?
 
