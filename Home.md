@@ -10,7 +10,7 @@
 
  [Using TeeBI at High level](https://github.com/Steema/BI/wiki/Using-TeeBI)
 
- #### Features:
+### Features:
 
   [Importing data](https://github.com/Steema/BI/wiki/importing)
 
@@ -20,7 +20,7 @@
 
   [BIWeb server](https://github.com/Steema/BI/wiki/biweb)
 
- #### Visualization:
+### Visualization:
 
   [Charts](https://github.com/Steema/BI/wiki/bichart) 
    
