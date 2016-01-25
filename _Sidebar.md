@@ -1,5 +1,9 @@
 [[Installing|installing-TeeBI]]
 
-B
+[[Introduction|Starting-Guide]]
 
-C
+[[Using TeeBI|highlevel]]
+
+[[Importing Data|importing]]
+
+
