@@ -4,13 +4,13 @@ In this mode, its not necessary to compile and install any package. Just add Tee
 
 The paths of TeeBI source code are:
 
-Common base sources: ..TeeBee\Sources
+Common base sources: `..\Sources`
 
-VCL specific sources:      ..TeeBee\Sources\VCL
+VCL specific sources: `..\Sources\VCL`
 
-Firemonkey specific:      ..TeeBee\Sources\FMX
+Firemonkey specific: `..\Sources\FMX`
 
-Optionally, folder containing algorithm-related sources: ..TeeBee\Algorithms
+Optionally, folder containing algorithm-related sources: `..\Sources\Algorithms`
 
 
 ### Simple demo:
@@ -35,7 +35,9 @@ The main class in TeeBI is called:  "TDataItem"
 TDataItem is simply a container for data, and can be configured in three different ways:
 
 -As a "column" of simple data, like numbers, text, dates, etc (equivalent to a dataset "field").
+
 -As a "grid" that has one or more "columns" (equivalent to a dataset "table").
+
 -As a "list" of TDataItem (equivalent to a "database" that has a group of "tables").
 
 The interesting thing here is that any "column" can also contain child columns, being each one of any of the above kinds. This makes possible to configure simple structures like plain tables, and also "unstructured" or hierarchical, like for example data coming from JSON, XML or NoSQL contents.
@@ -84,8 +86,10 @@ Customers.Items.Add( 'Name', TDataKind.dkText );
 Customers.Items.Add( 'BirthDate', TDataKind.dkDateTime );
 Customers.Items.Add( 'City', TDataKind.dkText );
 Customers.Items.Add( 'Salary', TDataKind.Single );
+
 // Fill one row
 Customers.Resize(1);
+
 // Row zero values:
 Customers['CustomerID'].Int32Data[0] := 1;
 Customers['Name'].TextData[0] := 'Acme Inc';
@@ -99,8 +103,12 @@ Customers['Salary'].SingleData[0] := 123.45;
 ```
 var Demo : TDataItem;
 Demo:= TDataItem.Create;
+
 Demo.Items.Add(Numbers);
 Demo.Items.Add(Customers);
+
+// This is equivalent also to do:
+// Demo:= TDataItem.Create( [Numbers,Customers] );
 ```
 
 ### Accessing Items (columns)
@@ -112,7 +120,7 @@ var D : TDataItem;
 D:= Demo['Customers'] ['City'];
 ```
 
-This is equivalent to:
+This is equivalent also to:
 
 ```
 D:= Customers['City'];
@@ -120,7 +128,7 @@ D:= Customers['City'];
 
 The above syntax will raise an exception if a given name cannot be found in the items array.
 
-If you wish to check the existance of a name without raising the exception, use the Find method instead:
+If you wish to check the existence of a name without raising the exception, use the Find method instead:
 
 ```
 if Demo['Customers'].Items.Find( 'City' ) then
@@ -134,6 +142,7 @@ The BI.Persist.pas unit contains classes to save and load TDataItem instances to
 Data is divided in two sections:
 
 1. Structure (data name, data kind, children data, basic statistics etc)
+
 2. Data array contents (the real data in the arrays) and data "maps" (indexes)
 
 These two sections can be saved to a single stream:
@@ -200,14 +209,14 @@ b:= Numbers.Missing[ 42 ];  // <-- Is Numbers column value at position 42 missin
 Numbers.Missing[ 123 ]:= True;
 ```
 
-Missing data will show as empty text in Grid cells, as empty content when exporting them, and it can optionally participate in summarizations (nulls considered as zeroes).
+Missing data will show as empty text in Grid cells, as empty content when exporting them, and it can optionally participate in summary aggregations (nulls considered as zeroes).
 
 When importing data, missing values are automatically detected (when there is a way to detect them, depending on the import source format).
 
 
 ### Expressions
 
-The BI.Expression.pas unit implements a general-purpose expression parser and evaluator. Several small classes represent basic expression operators. This unit can be used outside TeeBI projects, as it has only few dependences to Delphi RTL units.
+The BI.Expression.pas unit implements a general-purpose expression parser and evaluator. Several small classes represent basic expression operators. This unit can be used outside TeeBI projects, as it has only few dependencies to Delphi RTL units.
 
 The TExpression base class can be created from a text string, like:
 
