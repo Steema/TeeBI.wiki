@@ -2,7 +2,7 @@
 
 [[Introduction|Starting-Guide]]
 
-[[Using TeeBI|highlevel]]
+[[Using TeeBI|Using-TeeBI]]
 
 [[Importing Data|importing]]
 
