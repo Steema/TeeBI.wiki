@@ -51,7 +51,16 @@ If it's not there yet, it will appropriately load it from a disk file or from a 
 
 Data loaded via TStore does not need to be released explicitly (D.Free or D.DisposeOf), as it will be destroyed when the application finishes or the memory cache needs more memory.
 
-## TBIDataSet
+### Data Manager
+
+The Data Manager dialog allows adding data to a Store.
+
+Each data has a name that corresponds to the string parameter of `TStore.Load` method.
+
+![](https://github.com/Steema/BI/raw/master/docs/img/data_manager_steema.png)
+
+
+### TBIDataSet
 
 A BIDataSet is like a normal TDataSet component, with a "Data" property that can be assigned at design-time or runtime:
 
