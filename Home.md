@@ -13,8 +13,11 @@
  Features:
 
   [Importing data](https://github.com/Steema/BI/wiki/importing)
+
   [Queries and Summaries](https://github.com/Steema/BI/wiki/queries)
+
   [Exporting](https://github.com/Steema/BI/wiki/exporting)
+
   [BIWeb server](https://github.com/Steema/BI/wiki/biweb)
 
  Visualization:
@@ -46,7 +49,3 @@
  Delphi
 
  Lazarus
-
-
-
-
