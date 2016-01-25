@@ -12,4 +12,9 @@ Inside the IDE, the menu "TeeBI -> Data Manager" shows the Data Manager dialog w
 
 ![](https://github.com/Steema/BI/blob/master/docs/img/data_manager_steema.png)
 
+The IDE component palette includes a TeeBI category, for both VCL and Firemonkey frameworks.
+
+![](https://github.com/Steema/BI/blob/master/docs/img/ide_components.png)
+
+
 [Documentation](https://github.com/Steema/BI/wiki)
