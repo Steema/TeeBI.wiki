@@ -8,7 +8,7 @@
 
  [Introduction](https://github.com/Steema/BI/wiki/Starting-Guide)
 
- [High level](https://github.com/Steema/BI/wiki/highlevel)
+ [Using TeeBI at High level](https://github.com/Steema/BI/wiki/Using-TeeBI)
 
  Features:
 
