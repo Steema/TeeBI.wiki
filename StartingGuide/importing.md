@@ -52,23 +52,30 @@ The same applies to files with *.json, *.csv, *.xls, *.cds etc extensions. Just 
 
 Other helper methods in TBIFileSource and importing classes:
 
--TBIFileSource.ImportURL( 'http://acme.com/mydata.json');
--X.Import( Memo1.Lines );  // any TStrings containing xml data
--TBIFileSource.Import('c:\myfolder', '*.*', '', True)  // recursive folder import
--TBIDB.Import( FDConnection1 );   // database connections
--TBIDatasetSource.Import( MyDataSet1 );  // any TDataset-derived
+```
+TBIFileSource.ImportURL( 'http://acme.com/mydata.json');
+X.Import( Memo1.Lines );  // any TStrings containing xml data
+TBIFileSource.Import('c:\myfolder', '*.*', '', True)  // recursive folder import
+TBIDB.Import( FDConnection1 );   // database connections
+TBIDatasetSource.Import( MyDataSet1 );  // any TDataset-derived
+```
 
 Data Manager dialog (and all other dialogs) are available for both VCL and Firemonkey frameworks:
 
-![](img\data_manager.png)
+![](https://github.com/Steema/BI/blob/master/docs/img/data_manager.png)
 
 Different sources can be configured in the Data Manager, like:
 
 -Text files (CSV, JSON, XML) from a folder or an URL.
+
 -Microsoft Excel spreadsheets
+
 -Database connections (using FireDAC, SQLExpress or other libraries)
+
 -Data that is in another BIWeb server
+
 -Contents from compressed *.zip files
+
 
 Notes about the different data formats and importing them:
 
@@ -81,6 +88,7 @@ The above example uses the "default" engine (just using the parameterless Create
 For XML, the available engines are:
 
 -XmlDom (the standard xml code included by default in Delphi)
+
 -Omni ( https://code.google.com/p/omnixml )
 
 To specify an "engine", the only change is the import class should be created like:
@@ -93,7 +101,8 @@ X:=TBIXML.CreateEngine(TOmniXML.Create);
 Similar to xml, JSON import supports:
 
 -System.JSON (or DBXJSON for older Delphi versions)
--SuperObject ( https://github.com/hgourvest/superobject )
+
+-SuperObject <https://github.com/hgourvest/superobject>
 
 and the same code to use any of them, for example:
 
@@ -106,16 +115,20 @@ Importing databases can also be done specifying a different engine.
 
 The available options are:
 
--FireDAC (or SqlExpress)
--BDE
--UniDAC
+-[FireDAC](http://docwiki.embarcadero.com/RADStudio/Seattle/en/FireDAC)
+
+-[SqlExpress / dbExpress](http://docwiki.embarcadero.com/RADStudio/Seattle/en/Connecting_to_Databases_-_Overview)
+
+-[BDE](https://en.wikipedia.org/wiki/Borland_Database_Engine) (Borland Database Engine *deprecated*)
+
+-[UniDAC](https://www.devart.com/unidac/)
 
 ```
 uses BI.Data.DB.SqlExpr;
 X:=TBIDB.CreateEngine(TDBSqlExprEngine.Create);  // <-- use SqlExpress instead of FireDAC
 ```
 
-Other "engines" will be implemented in the near future.
+Other "engines" will be implemented in the near future on-demand.
 
 
 
