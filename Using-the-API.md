@@ -1,4 +1,4 @@
-## Low level
+## Using TeeBI at low level
 
 In this mode, its not necessary to compile and install any package. Just add TeeBI source code folders to your project (Project->Options->Delphi directories->Search Path), or to global environment Tools->Options, and start using TeeBI units.
 
