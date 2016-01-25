@@ -32,7 +32,7 @@
 
 ### Using the API
 
- [Low level](https://github.com/Steema/BI/wiki/lowlevel)
+ [Low level](https://github.com/Steema/BI/wiki/Using-the-api)
  
  [Data Cursor](https://github.com/Steema/BI/wiki/datacursor)
 
