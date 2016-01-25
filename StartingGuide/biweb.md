@@ -11,7 +11,7 @@ When using the TStore.Load method from a client application pointing to a remote
 BIWeb then responds with a binary stream that is a mirror 100% of the stream persisted in the remote disk.
 
 
-![](img\biweb.png)
+![](https://github.com/Steema/BI/blob/master/docs/img/biweb.png)
 
 The default ip port for BIWeb is 15015.
 
@@ -20,7 +20,9 @@ Clients can request data using zip compression, by code or configuring it at TSt
 BIWeb can also be called and managed from a normal browser (Chrome, Firefox, etc), for example:
 
 <http://steema.cat:15015/?data=SQLite_demo|Products&format=.htm>
+
 <http://steema.cat:15015/?data=SQLite_demo|Products&format=.htm&sort=UnitsInStock:descending>
+
 <http://steema.cat:15015/?data=SQLite_demo|%22Order%20Details%22&format=.htm&summary=sum(Quantity);Categories.CategoryName>
 
 Requesting data from a BIWeb server by code, example:
@@ -28,11 +30,12 @@ Requesting data from a BIWeb server by code, example:
 ```
 if TStores.IndexOf('London')=-1 then
    TStores.Add('London','web:www.acme.co.uk:15015');
+
 var Products : TDataItem;
 Products:=TStore.Load('London','SQLite_Demo')['Products'];
 ```
 
-Queries (TDataSelect class) and summaries (TDataSumary class) can be executed remotely in a BIWeb server and the query output results returned as a TDataItem object by requesting a URL with the query parameters.
+[Queries](https://github.com/Steema/BI/wiki/queries) (TDataSelect class) and summaries (TDataSumary class) can be executed remotely in a BIWeb server and the query output results returned as a TDataItem object by requesting a URL with the query parameters.
 
 
 
