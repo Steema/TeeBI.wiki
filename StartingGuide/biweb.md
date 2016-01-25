@@ -4,7 +4,7 @@ BIWeb is a simple project to generate an executable (VCL and Firemonkey) that im
 
 Full sources are included.
 
-The server runs as a taskbar tool icon and allows remote clients to request data, calculate and return summaries, and to return exported data in html (<table>), jpeg, png, json, xml, etc formats.
+The server runs as a taskbar tool icon and allows remote clients to request data, calculate and return summaries, and to return exported data in html (table tag), jpeg, png, json, xml, etc formats.
 
 When using the TStore.Load method from a client application pointing to a remote "store", the store automatically configures the url and initiates the request to a BIWeb.
 
