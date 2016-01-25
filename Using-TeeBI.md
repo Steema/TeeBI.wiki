@@ -1,4 +1,4 @@
-## High Level
+## Using TeeBI
 
 The low-level classes and features explained above, are used in "high-level" mode by several design-time components, user interface dialogs, and the "BIWeb" server.
 
