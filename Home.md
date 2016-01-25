@@ -24,13 +24,19 @@
 
   [Charts](https://github.com/Steema/BI/wiki/bichart) 
    
+### Algorithms and Statistics:
+
  [Machine-Learning](https://github.com/Steema/BI/wiki/machine-learning)
 
  [Statistics](https://github.com/Steema/BI/wiki/statistics)
 
+### Using the API
+
  [Low level](https://github.com/Steema/BI/wiki/lowlevel)
  
-  [Data Cursor](https://github.com/Steema/BI/wiki/datacursor)
+ [Data Cursor](https://github.com/Steema/BI/wiki/datacursor)
+
+### 3rd Party support
 
  [3rd party supported products](https://github.com/Steema/BI/wiki/3rd-party-supported-products)
   
