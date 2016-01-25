@@ -1,4 +1,4 @@
-A
+[[Installing|installing-TeeBI]]
 
 B
 
