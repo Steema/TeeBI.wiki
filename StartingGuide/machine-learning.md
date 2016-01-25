@@ -3,6 +3,7 @@
 Included in TeeBI are two native algorithms developed in Delphi language, with more to come:
 
 -DecisionTree  (unit BI.Algorithm.DecisionTree)
+
 -Clustering  (unit BI.Algorithm.Clustering)
 
 Example of use by code:
