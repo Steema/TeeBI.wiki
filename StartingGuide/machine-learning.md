@@ -8,7 +8,7 @@ Included in TeeBI are two native algorithms developed in Delphi language, with m
 
 Example of use by code:
 
-```
+```pascal
 uses BI.Algorithm.DecisionTree;
 var Tree: TDecisionTree;
 Tree:= TDecisionTree.Create( Orders );
@@ -19,7 +19,7 @@ Tree.Calculate;
 
 In this case of a TDecisionTree, the algorithm output is a tree of nodes that can be iterated and used in different ways, like displaying it:
 
-```
+```pascal
 Memo1.Lines:= GetTreeRules( Tree.Root );
 ```
 
