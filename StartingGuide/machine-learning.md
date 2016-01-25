@@ -36,6 +36,8 @@ There are two ways to interact with R, one is using disk files invoking R comman
 
 The other way (much better) is using native direct access to R dll using the opaR api.
 
+<https://github.com/SigmaSciences/opaR>
+
 
 ## Python / Scikit-learn integration:
 
