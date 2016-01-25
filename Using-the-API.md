@@ -49,7 +49,7 @@ In some way, a TDataItem class resembles Python lists or Numpy ndarrays, or R Da
 
 #### Creating a column (field):
 
-```
+```pascal
 uses BI.Data;  // <-- main unit
   var Numbers : TDataItem;   // <-- instance
   Numbers:= TDataItem.Create;
@@ -63,7 +63,7 @@ uses BI.Data;  // <-- main unit
 
 Data inside TDataItem lives in simple arrays, one array for each different data kind.
 
-```
+```pascal
 var t : Integer;
 for t:= 0 to Numbers.Count-1 do
       Numbers.Int32Data[t] := Round(123*Random);
@@ -75,7 +75,7 @@ This is the reason of having several XXXData array fields instead of just one Da
 
 ### Creating a "grid" (table):
 
-```
+```pascal
 var Customers : TDataItem;
 Customers:= TDataItem.Create(True);   // <-- True means it is a table
 Customers.Name:= 'Customers';
@@ -100,7 +100,7 @@ Customers['Salary'].SingleData[0] := 123.45;
 
 ### Creating a "list" (group of data):
 
-```
+```pascal
 var Demo : TDataItem;
 Demo:= TDataItem.Create;
 
@@ -115,14 +115,14 @@ Demo.Items.Add(Customers);
 
 Using the default property of data, chaining consecutive names:
 
-```
+```pascal
 var D : TDataItem;
 D:= Demo['Customers'] ['City'];
 ```
 
 This is equivalent also to:
 
-```
+```pascal
 D:= Customers['City'];
 ```
 
@@ -130,7 +130,7 @@ The above syntax will raise an exception if a given name cannot be found in the 
 
 If you wish to check the existence of a name without raising the exception, use the Find method instead:
 
-```
+```pascal
 if Demo['Customers'].Items.Find( 'City' ) then
 ...
 ```
@@ -147,7 +147,7 @@ Data is divided in two sections:
 
 These two sections can be saved to a single stream:
 
-```
+```pascal
 uses BI.Persist;
 var M : TMemoryStream;
 M:= TMemoryStream.Create;
@@ -156,7 +156,7 @@ TDataItemPersistence.Save( Demo, M );
 
 ...and then reloaded it later:
 
-```
+```pascal
 Demo.Free; // <-- forget existing data and release memory
 M.Position:= 0;
 Demo:= TDataItemPersistence.Load( M );
@@ -182,7 +182,7 @@ Links enable queries (explained later, see "Summary") that can automatically gro
 
 Links are expressed as "Master->Detail" relations. For example in the above code we can add a new table:
 
-```
+```pascal
 var Orders : TDataItem;
 Orders:= TDataItem.Create(True);
 Orders.Items.Add('Quantity', TDataKind.dkSingle);
@@ -201,7 +201,7 @@ An special case of master-detail relationship is when a data in "table" mode is 
 
 TDataItem maintains a list of "missing" values ("null" data) in the Missing property:
 
-```
+```pascal
 var b : Boolean;
 b:= Numbers.Missing[ 42 ];  // <-- Is Numbers column value at position 42 missing ?
 
@@ -220,7 +220,7 @@ The BI.Expression.pas unit implements a general-purpose expression parser and ev
 
 The TExpression base class can be created from a text string, like:
 
-```
+```pascal
 ShowMessage( TExpression.Evaluate( ' (3 * 4) + ( 5 * 2 )' ).ToString );
 ```
 
@@ -228,7 +228,7 @@ Outputs:  22
 
 or it can be directly created by (advanced) code if necessary, chaining each part of the expression to form a "expression tree":
 
-```
+```pascal
 uses BI.Expression;
 var Sum : TArithmeticExpression;
 Sum:= TArithmeticExpression.Create;
@@ -270,7 +270,7 @@ These TDataItem-enabled expressions can be used in several places:
 
 The TDataItem SortBy method allows sorting data (a single column or all rows in a table), by a single data item, like:
 
-```
+```pascal
 Orders.SortBy( Orders['Quantity'] , True );   // <-- ascending order
 ```
 
@@ -292,7 +292,7 @@ When evaluating the expression for each row in the data to filter, all rows that
 
 For example:
 
-```
+```pascal
 uses BI.DataSource, BI.DataSet;
 
 BIDataSet1.Data:= Orders;
