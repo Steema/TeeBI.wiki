@@ -23,8 +23,6 @@ BIWeb can also be called and managed from a normal browser (Chrome, Firefox, etc
 
 <http://steema.cat:15015/?data=SQLite_demo|Products&format=.htm&sort=UnitsInStock:descending>
 
-<http://steema.cat:15015/?data=SQLite_demo|%22Order%20Details%22&format=.htm&summary=sum(Quantity);Categories.CategoryName>
-
 Requesting data from a BIWeb server by code, example:
 
 ```pascal
@@ -36,6 +34,12 @@ Products:=TStore.Load('London','SQLite_Demo')['Products'];
 ```
 
 [Queries](https://github.com/Steema/BI/wiki/queries) (TDataSelect class) and summaries (TDataSumary class) can be executed remotely in a BIWeb server and the query output results returned as a TDataItem object by requesting a URL with the query parameters.
+
+For example:
+
+Sum of Order Quantity by Category Name, executed server-side:
+
+<http://steema.cat:15015/?data=SQLite_demo|%22Order%20Details%22&format=.htm&summary=sum(Quantity);Categories.CategoryName>
 
 
 
