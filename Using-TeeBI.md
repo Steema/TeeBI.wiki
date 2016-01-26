@@ -34,14 +34,14 @@ Or to a simple *.ini file for other systems (Mac OSX, iOS, Android).
 
 The BI.Persist unit includes classes to manage stores by code (TStore and TStores classes). The TStore class can also be used to obtain (load) data from a Store into memory:
 
-```
+```pascal
 var D : TDataItem;
 D:= TStore.Load( 'SQLite_demo' );   // <-- from the "default" store
 ```
 
 or:
 
-```
+```pascal
 D:= TStore.Load( 'Hong Kong', 'SQLite_demo' );   // <-- from a specific "Hong Kong" store
 ```
 
@@ -64,7 +64,7 @@ Each data has a name that corresponds to the string parameter of `TStore.Load` m
 
 A BIDataSet is like a normal TDataSet component, with a "Data" property that can be assigned at design-time or runtime:
 
-```
+```pascal
 BIDataSet1.Data := Orders;
 BIDataSet1.Open;
 ```
@@ -77,7 +77,7 @@ When linking a BIDataSet to a BIGrid or BIChart (through a standard TDataSource 
 
 BIDataset can then be used as a normal (read-only by default) Dataset:
 
-```
+```pascal
 DataSource1.Dataset := BIDataSet1;
 DBGrid1.DataSource := DataSource1;
 ```
