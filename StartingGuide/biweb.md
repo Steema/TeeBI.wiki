@@ -33,6 +33,8 @@ var Products : TDataItem;
 Products:=TStore.Load('London','SQLite_Demo')['Products'];
 ```
 
+### Remote Queries
+
 [Queries](https://github.com/Steema/BI/wiki/queries) (TDataSelect class) and summaries (TDataSumary class) can be executed remotely in a BIWeb server and the query output results returned as a TDataItem object by requesting a URL with the query parameters.
 
 For example:
