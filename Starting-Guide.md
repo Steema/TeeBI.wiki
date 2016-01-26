@@ -30,9 +30,8 @@ TeeBI can be used in two different modes:
 
 -[Low level](https://github.com/Steema/BI/wiki/lowlevel) (just runtime support, no design-time)
 
--[High level](https://github.com/Steema/BI/wiki/highlevel) (design-time)
+-[High level](https://github.com/Steema/BI/wiki/Using-TeeBI) (design-time)
 
 The "Low level" section is an overview of the library base classes.
 
-If you want to skip programming, jump directly to High Level section.
 
