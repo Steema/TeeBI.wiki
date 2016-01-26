@@ -27,7 +27,7 @@ BIWeb can also be called and managed from a normal browser (Chrome, Firefox, etc
 
 Requesting data from a BIWeb server by code, example:
 
-```
+```pascal
 if TStores.IndexOf('London')=-1 then
    TStores.Add('London','web:www.acme.co.uk:15015');
 
