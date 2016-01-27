@@ -4,6 +4,10 @@
 
 ## For developers:
 
+### Download Latest Version
+
+[Click here](https://drive.google.com/file/d/0BymV3q6di65nTHFOU2U1aENITFk) to download the latest full TeeBI source code, recompile tool, BIWeb server and demos.
+
 ### Starting Guide
 
 - [Introduction](https://github.com/Steema/BI/wiki/Starting-Guide)
@@ -58,6 +62,6 @@
 
 - .Net
 
-- Delphi (VCL and Firemonkey)
+- [Delphi](https://github.com/Steema/BI/tree/master/src/delphi) (VCL and Firemonkey)
 
 - Lazarus (LCL)
