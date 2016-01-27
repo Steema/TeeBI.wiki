@@ -6,39 +6,43 @@
 
 ### Starting Guide
 
- [Introduction](https://github.com/Steema/BI/wiki/Starting-Guide)
+- [Introduction](https://github.com/Steema/BI/wiki/Starting-Guide)
 
- [Using TeeBI at High level](https://github.com/Steema/BI/wiki/Using-TeeBI)
+- [Using TeeBI without programming](https://github.com/Steema/BI/wiki/Using-TeeBI)
 
 ### Features:
 
-  [Importing data](https://github.com/Steema/BI/wiki/importing)
+-  [Importing data](https://github.com/Steema/BI/wiki/importing)
 
-  [Queries and Summaries](https://github.com/Steema/BI/wiki/queries)
+-  [Queries and Summaries](https://github.com/Steema/BI/wiki/queries)
 
-  [Exporting](https://github.com/Steema/BI/wiki/exporting)
+-  [Exporting](https://github.com/Steema/BI/wiki/exporting)
 
-  [BIWeb server](https://github.com/Steema/BI/wiki/biweb)
+-  [BIWeb server](https://github.com/Steema/BI/wiki/biweb)
 
 ### Visualization:
 
-  [Charts](https://github.com/Steema/BI/wiki/bichart) 
+-  [Charts](https://github.com/Steema/BI/wiki/bichart) 
+
+-  Grids
+
+-  Visualizer (automatic charts and grids)
    
 ### Algorithms and Statistics:
 
- [Machine-Learning](https://github.com/Steema/BI/wiki/machine-learning)
+- [Machine-Learning](https://github.com/Steema/BI/wiki/machine-learning)
 
- [Statistics](https://github.com/Steema/BI/wiki/statistics)
+- [Statistics](https://github.com/Steema/BI/wiki/statistics)
 
 ### Using the API
 
- [Low level](https://github.com/Steema/BI/wiki/Using-the-api)
+- [Low level classes](https://github.com/Steema/BI/wiki/Using-the-api)
  
- [Data Cursor](https://github.com/Steema/BI/wiki/datacursor)
+- [Data Cursor](https://github.com/Steema/BI/wiki/datacursor)
 
 ### 3rd Party support
 
- [3rd party supported products](https://github.com/Steema/BI/wiki/3rd-party-supported-products)
+- [3rd party supported products](https://github.com/Steema/BI/wiki/3rd-party-supported-products)
   
 ### Tutorials
 
@@ -46,14 +50,14 @@
 
 ### Technical notes
 
-[IDEs and packages](https://github.com/Steema/BI/wiki/technical)
+- [IDEs and packages](https://github.com/Steema/BI/wiki/technical)
 
-[Release Notes (changelog)](https://github.com/Steema/BI/blob/master/docs/releasenotes.md)
+- [Release Notes (changelog)](https://github.com/Steema/BI/blob/master/docs/releasenotes.md)
  
 ### API Reference
 
- .Net
+- .Net
 
- Delphi
+- Delphi (VCL and Firemonkey)
 
- Lazarus
+- Lazarus (LCL)
