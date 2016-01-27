@@ -1,6 +1,8 @@
 # Welcome to the SteeBI documentation
 
-## For data analysts
+## For data analysts:
+
+Please visit [SteeBI](http://www.steebi.com) website for more information about TeeBI for non-developers.
 
 ## For developers:
 
