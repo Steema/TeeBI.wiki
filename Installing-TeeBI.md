@@ -16,5 +16,10 @@ The IDE component palette includes a TeeBI category, for both VCL and Firemonkey
 
 ![](https://github.com/Steema/BI/blob/master/docs/img/ide_components.png)
 
+### Installing R and Python support for machine-learning
+
+TeeBI algorithms for R and Python can be optionally installed.
+
+[Instructions to install R and Python TeeBI support](https://github.com/Steema/BI/wiki/Installing-R-and-Python)
 
 [Documentation](https://github.com/Steema/BI/wiki)
