@@ -14,6 +14,8 @@
 
 - [Using TeeBI without programming](https://github.com/Steema/BI/wiki/Using-TeeBI)
 
+- [Installing TeeBI in Delphi IDE](https://github.com/Steema/BI/wiki/Installing-TeeBI)
+
 ### Features:
 
 -  [Importing data](https://github.com/Steema/BI/wiki/importing)
