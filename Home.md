@@ -47,6 +47,8 @@
 ### Technical notes
 
 [IDEs and packages](https://github.com/Steema/BI/wiki/technical)
+
+[Release Notes (changelog)](https://github.com/Steema/BI/blob/master/docs/releasenotes.md)
  
 ### API Reference
 
