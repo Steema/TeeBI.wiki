@@ -16,6 +16,16 @@ The IDE component palette includes a TeeBI category, for both VCL and Firemonkey
 
 ![](https://github.com/Steema/BI/blob/master/docs/img/ide_components.png)
 
+### TeeChart and TeeBI
+
+The visualization part of TeeBI (TBIChart and TBIVisualizer controls) require a version of TeeChart installed on the IDE.
+
+The recompile tool automatically determines which TeeChart version, if any, is installed at each IDE.
+
+If the TeeChart version is "Lite" (the one that comes included by default), it will recompile TeeBI packages using only the Lite features.
+
+The Pro version of TeeChart includes many more capabilities, like 3D charts, many more "Series" styles and helper tool components that are used by TeeBI when it is detected.
+
 ### Installing R and Python support for machine-learning
 
 TeeBI algorithms for R and Python can be optionally installed.
