@@ -93,7 +93,7 @@ The SQL "top" (or "limit") clause can only be specified as integer number of row
 Another key class in TeeBI is the TSummary class, that is more or less equivalent to an "SQL query".
 
 ```delphi
-uses [BI.Summary](https://github.com/Steema/BI/blob/master/src/delphi/BI.Summary.pas);
+uses BI.Summary;
 var S : TSummary;
 S:= TSummary.Create;
 ```
