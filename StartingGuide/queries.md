@@ -4,11 +4,11 @@ The TDataSelect class creates new TDataItem objects from other data and expressi
 
 Note: TDataSelect implements the SQL language subset that does not involve aggregations (sum, count, min, max, average) or "group by" consolidations.
 
-Aggregations are done using the TSummary class (see below).
+Aggregations are done using the [TSummary](https://github.com/Steema/BI/blob/master/src/delphi/BI.Summary.pas) class (see below).
 
 ### Simple query examples:
 
-```
+```delphi
 uses BI.DataSource;
 var Query1 : TDataSelect;
 Query1 := TDataSelect.Create;
@@ -36,7 +36,7 @@ Selecting data from different tables does not require specifying the "from" and 
 "select Customers.CompanyName, ShipVia, Shippers.CompanyName from Orders, Customers, Shippers
 where Customers.CustomerID=Orders.CustomerID and Shippers.ShipperID=Orders.ShipVia"
 
-```
+```delphi
 Query1.Add(Customers['CompanyName']);
 Query1.Add(Orders['ShipVia']);
 Query1.Add(Shippers['CompanyName']);
@@ -47,7 +47,7 @@ TDataSelect includes also a Filter expression property (equivalent to SQL "where
 "select distinct Country from Customers
 where Country <> "Mexico" order by Country"
 
-```
+```delphi
 Query1.Add(Customers['Country']);
 Query1.SortBy.Add(Query1.Items[0]);
 Query1.Distinct:=True;
@@ -58,7 +58,7 @@ Query1.Filter:=TDataFilter.FromString(Customers,'Country<>"Mexico"');
 
 "select ProductID, UnitPrice * ( UnitsInStock + UnitsOnOrder ) from Products"
 
-```
+```delphi
 Query1.Add(Products['ProductID']);
 Query1.Add(Products,'UnitPrice * (UnitsInStock+UnitsOnOrder)');
 ```
@@ -67,13 +67,13 @@ There are to ways to use query objects.
 
 One way is executing a query calling the "Calculate" function, which returns a new TDataItem with the query results:
 
-```
+```delphi
 BIGrid1.Data := Query1.Calculate;
 ```
 
 Another is using the query object as a "provider" for another TDataItem:
 
-```
+```delphi
 var MyData : TDataItem;
 MyData := TDataItem.Create(Query1);
 ```
@@ -92,15 +92,15 @@ The SQL "top" (or "limit") clause can only be specified as integer number of row
 
 Another key class in TeeBI is the TSummary class, that is more or less equivalent to an "SQL query".
 
-```
-uses BI.Summary;
+```delphi
+uses [BI.Summary](https://github.com/Steema/BI/blob/master/src/delphi/BI.Summary.pas);
 var S : TSummary;
 S:= TSummary.Create;
 ```
 
 Similar to TDataSelect queries, when "executing" a TSummary, the resulting output is just another instance of a TDataItem:
 
-```
+```delphi
 var Output : TDataItem;
 Output:= S.Calculate;
 ```
@@ -111,8 +111,8 @@ The "Output" data can be persisted, used anywhere else (grids, charts, etc), and
 
 A Summary needs at least one of these two things to generate an output:
 
--Measure
--GroupBy
+- Measure
+- GroupBy
 
 A "measure" is an aggregation operation on a data item (like Sum, Average, Min, Max or Count).
 
@@ -134,7 +134,7 @@ Another internal feature of TSummary is the automatic on-demand generation of "i
 
 The AddMeasure method returns an instance of a TMeasure object:
 
-```
+```delphi
 var MyMeasure: TMeasure;
 MyMeasure:= S.AddMeasure(...);
 ```
@@ -164,7 +164,7 @@ Count aggregation on "distinct" values is not currently supported.
 
 The other part of a TSummary are "groupby" definitions:
 
-```
+```delphi
 var ByCategory  : TGroupBy;
 ByCategory:= S.AddGroupBy( Products['CategoryID'] );
 ```
@@ -181,19 +181,19 @@ GroupBy items have several properties to customize them, like "layout":
 
 `ByCategory.Layout := TGroupByLayout.Rows;`
 
-![](img\summary_rows_layout.png)
+![](https://github.com/Steema/BI/blob/master/docs/img/summary_rows_layout.png)
 
 "Columns" layout will generate the output with a different column for each "Product Category":
 
 `ByCategory.Layout := TGroupByLayout.Columns;`
 
-![](img\summary_columns_layout.png)
+![](https://github.com/Steema/BI/blob/master/docs/img/summary_columns_layout.png)
 
 "Automatic" means TSummary will choose itself the "best" combination of "rows" and "columns" for each groupby, for example (using Year and Quarter groups) :
 
 `ByCategory.Layout := TGroupByLayout.Automatic;`
 
-![](img\summary_automatic_layout.png)
+![](https://github.com/Steema/BI/blob/master/docs/img/summary_automatic_layout.png)
 
 Automatic is the default layout setting.
 
@@ -216,11 +216,13 @@ Any groupby can be duplicated in the same summary, so we can for example display
 
 When using "continous" data such as float or integer values, TSummary can be configured to group results using an "histogram":
 
-```
+```delphi
 var ByPrice: TGroupBy;
 ByPrice:= S.AddGroupBy( Products['Price'] );
+
 // For example we want to split the full "Price" range in 10 groups:
 ByPrice.Histogram.NumBins:= 10;
+
 // Or we can define the fixed size for each group:
 ByPrice.Histogram.BinSize:= 200;
 ```
@@ -229,7 +231,7 @@ Other properties of Histogram enable defining the minimum and maximum values for
 
 Histogram groupby on "UnitPrice":
 
-![](img\summary_histogram.png)
+![](https://github.com/Steema/BI/blob/master/docs/img/summary_histogram.png)
 
 
 ### Filtering data in Summaries:
@@ -248,7 +250,7 @@ The difference is the Having property allows using summary measure names because
 
 Example, using the above Summary code, only sums bigger than 5000 will be returned:
 
-```
+```delphi
 S.AddMeasure(  Orders['Quantity'], TAggregate.Sum );
 S.Having.Add('{Sum of Quantity} > 5000');
 S.AddGroupBy( Categories['CategoryName'] );
@@ -258,6 +260,4 @@ BIGrid1.Data:= S.Calculate;
 Note: A summary can also be used at design-time in high-level mode, clicking the "Data" property of a TBIDataSet, TBIGrid or TBIChart in the Object Inspector.
 
 A design-time editor dialog provides a user interface to define the summary properties and preview the output.
-
-
 
