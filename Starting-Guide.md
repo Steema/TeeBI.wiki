@@ -28,9 +28,9 @@ Plugin classes are provided to choose your preferred [3rd party](https://github.
 
 TeeBI can be used in two different modes:
 
--[Low level](https://github.com/Steema/BI/wiki/Using-the-API) (just runtime support, no design-time)
+- [Low level](https://github.com/Steema/BI/wiki/Using-the-API) (just runtime support, no design-time)
 
--[High level](https://github.com/Steema/BI/wiki/Using-TeeBI) (design-time, no programming required)
+- [High level](https://github.com/Steema/BI/wiki/Using-TeeBI) (design-time, no programming required)
 
 The "Low level" section is an overview of the library base classes.
 
