@@ -52,9 +52,9 @@ Please visit [SteeBI](http://www.steebi.com) website for more information about 
 
 - [3rd party supported products](https://github.com/Steema/BI/wiki/3rd-party-supported-products)
   
-### Tutorials
+### Tutorials and Examples
 
-### Examples
+- [Demo projects](https://github.com/Steema/BI/tree/master/demos)
 
 ### Technical notes
 
@@ -68,4 +68,3 @@ Please visit [SteeBI](http://www.steebi.com) website for more information about 
 
 - [Delphi](https://github.com/Steema/BI/tree/master/src/delphi) (VCL and Firemonkey)
 
-- Lazarus (LCL)
