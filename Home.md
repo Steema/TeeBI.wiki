@@ -64,7 +64,9 @@ Please visit [SteeBI](http://www.steebi.com) website for more information about 
  
 ### API Reference
 
-- .Net
+- [.Net](http://docs.steebi.com/net/html/d16a15ad-6013-5ff2-4c70-3d6ff966e7b7.htm)
 
-- [Delphi](https://github.com/Steema/BI/tree/master/src/delphi) (VCL and Firemonkey)
+- [Delphi API Reference](http://docs.steebi.com/vclfmx/docs/Docs/API_Reference/Doc/Html/)
+
+- [Delphi Unit Interfaces](https://github.com/Steema/BI/tree/master/src/delphi) (VCL and Firemonkey)
 
