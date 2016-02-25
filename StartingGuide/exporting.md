@@ -12,6 +12,8 @@ WriteLn( JSON.AsString );
 
 Data can be exported to the following formats: CSV, HTML, XML, JSON, Excel, ClientDataset, PDF.
 
+[Export demo](https://github.com/Steema/BI/tree/master/demos/delphi/vcl/Export)
+
 ### Microsoft Excel exporting:
 
 Any TDataItem object can be exported to Microsoft Excel format (*.xls, *.xlsx, etc), without the need to have Excel installed on that machine, by using a "plugin" class to a 3rd party library.
@@ -29,6 +31,4 @@ uses BI.Data.Excel, BI.Data.Excel.TMSFlexCel;
 TBIExcelExport.Engine:=TBITMSFlexCel;
 TBIExcelExport.SaveToFile(MyData, 'mydata.xlsx');
 ```
-
-Beta note: PDF exporting is not yet finished.
 
