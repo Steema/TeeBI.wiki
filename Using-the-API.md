@@ -45,6 +45,14 @@ The interesting thing here is that any "column" can also contain child columns, 
 
 In some way, a TDataItem class resembles Python lists or Numpy ndarrays, or R DataFrames.
 
+### Example
+
+An example project showing the different kind of structures that TDataItem can do, including master-detail 1:N relationships:
+
+[Creating TDataItem by code](https://github.com/Steema/BI/wiki/Creating-TDataItem-by-code)
+
+
+
 ### First sample:
 
 #### Creating a column (field):
@@ -298,4 +306,3 @@ uses BI.DataSource, BI.DataSet;
 BIDataSet1.Data:= Orders;
 BIDataSet1.Cursor.Filter:=TDataExpression.FromString(BIDataSet1.Data,'(Quantity>5) and (Price<=100)');
 ```
-
