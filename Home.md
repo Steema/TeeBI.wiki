@@ -8,7 +8,7 @@ Please visit [SteeBI](http://www.steebi.com) website for more information about 
 
 ### Download Latest Version
 
-[Click here](https://drive.google.com/file/d/0BymV3q6di65nTHFOU2U1aENITFk) to download the latest full TeeBI source code, recompile tool, BIWeb server and demos.
+[Click here](http://www.steebi.com/files/code/beta/vcl_fmx/) to download the latest full TeeBI source code, recompile tool, BIWeb server and demos.
 
 ### Starting Guide
 
