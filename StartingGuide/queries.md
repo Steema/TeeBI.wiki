@@ -63,7 +63,7 @@ Query1.Add(Products['ProductID']);
 Query1.Add(Products,'UnitPrice * (UnitsInStock+UnitsOnOrder)');
 ```
 
-There are to ways to use query objects.
+There are two ways to use query objects.
 
 One way is executing a query calling the "Calculate" function, which returns a new TDataItem with the query results:
 
