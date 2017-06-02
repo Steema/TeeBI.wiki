@@ -6,7 +6,7 @@ When using the TeeBIRecompile.exe tool to recompile TeeBI source code, each ide 
 
 The "Pro" version enables more functionality, like automatic custom axes to display complex TDataItem sub-data, axes scrollers, many more charting styles (series types) and so on.
 
-There are to ways to visualize data in graphical format.
+There are two ways to visualize data in graphical format.
 
 One is using the TBIChart control, for example:
 
