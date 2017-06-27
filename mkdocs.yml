@@ -17,6 +17,7 @@ pages:
         - Statistics: StartingGuide/statistics.md
     - Using the API:
         - Low level classes: Using-the-API.md
+        - Creating-TDataItem-by-code: Creating-TDataItem-by-code.md
         - Data Cursor: StartingGuide/datacursor.md
     - 3rd Party support:
         - 3rd party supported products: 3rd-party-supported-products.md
