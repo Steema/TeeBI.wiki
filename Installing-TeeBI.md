@@ -31,5 +31,3 @@ The Pro version of TeeChart includes many more capabilities, like 3D charts, man
 TeeBI algorithms for R and Python can be optionally installed.
 
 [Instructions to install R and Python TeeBI support](https://github.com/Steema/BI/wiki/Installing-R-and-Python)
-
-[Documentation](https://github.com/Steema/BI/wiki)
