@@ -11,6 +11,7 @@ pages:
         - Queries and Summaries: StartingGuide/queries.md
         - Exporting: StartingGuide/exporting.md
         - BIWeb server: StartingGuide/biweb.md
+        - Encryption: StartingGuide/encryption.md
     - Visualization:
         - Charts: StartingGuide/bichart.md
     - Algorithms and Statistics:

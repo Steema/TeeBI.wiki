@@ -30,6 +30,8 @@ Please visit [SteeBI](http://www.steebi.com) website for more information about 
 
 -  [BIWeb server](https://github.com/Steema/BI/wiki/biweb)
 
+-  [Encryption](https://github.com/Steema/BI/wiki/encryption)
+
 ### Visualization:
 
 -  [Charts](https://github.com/Steema/BI/wiki/bichart) 
