@@ -22,6 +22,8 @@ Please visit [SteeBI](http://www.steebi.com) website for more information about 
 
 -  [Importing data](https://github.com/Steema/BI/wiki/importing)
 
+-  [Importing CSV data](https://github.com/Steema/BI/wiki/Importing-CSV-data)
+
 -  [Queries and Summaries](https://github.com/Steema/BI/wiki/queries)
 
 -  [Exporting](https://github.com/Steema/BI/wiki/exporting)

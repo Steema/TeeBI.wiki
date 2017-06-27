@@ -7,6 +7,7 @@ pages:
         - Installing TeeBI in Delphi IDE: Installing-TeeBI.md
     - Features:
         - Importing data: StartingGuide/importing.md
+        - Importing CSV data: Importing-CSV-data.md
         - Queries and Summaries: StartingGuide/queries.md
         - Exporting: StartingGuide/exporting.md
         - BIWeb server: StartingGuide/biweb.md
