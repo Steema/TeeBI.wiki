@@ -32,6 +32,8 @@ Please visit [SteeBI](http://www.steebi.com) website for more information about 
 
 -  [Encryption](https://github.com/Steema/BI/wiki/encryption)
 
+-  [GEO data](https://github.com/Steema/BI/wiki/geodata)
+
 ### Visualization:
 
 -  [Charts](https://github.com/Steema/BI/wiki/bichart) 

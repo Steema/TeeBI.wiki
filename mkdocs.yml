@@ -12,6 +12,7 @@ pages:
         - Exporting: StartingGuide/exporting.md
         - BIWeb server: StartingGuide/biweb.md
         - Encryption: StartingGuide/encryption.md
+        - GEO data: StartingGuide/geodata.md
     - Visualization:
         - Charts: StartingGuide/bichart.md
     - Algorithms and Statistics:
