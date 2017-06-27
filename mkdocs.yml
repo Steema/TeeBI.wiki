@@ -1,0 +1,26 @@
+site_name: TeeBI Documentation
+pages:
+    - Home: index.md
+    - Starting Guide:
+        - Introduction: Starting-Guide.md
+        - Using TeeBI without programming: Using-TeeBI.md
+        - Installing TeeBI in Delphi IDE: Installing-TeeBI.md
+    - Features:
+        - Importing data: StartingGuide/importing.md
+        - Queries and Summaries: StartingGuide/queries.md
+        - Exporting: StartingGuide/exporting.md
+        - BIWeb server: StartingGuide/biweb.md
+    - Visualization:
+        - Charts: StartingGuide/bichart.md
+    - Algorithms and Statistics:
+        - Machine-Learning: StartingGuide/machine-learning.md
+        - Statistics: StartingGuide/statistics.md
+    - Using the API:
+        - Low level classes: Using-the-API.md
+        - Data Cursor: StartingGuide/datacursor.md
+    - 3rd Party support:
+        - 3rd party supported products: 3rd-party-supported-products.md
+    - Technical notes:
+        - IDEs and packages: StartingGuide/technical.md
+
+theme: material
