@@ -45,7 +45,9 @@ Please visit [SteeBI](http://www.steebi.com) website for more information about 
 ### Using the API
 
 - [Low level classes](https://github.com/Steema/BI/wiki/Using-the-api)
- 
+
+- [Creating TDataItem by code](https://github.com/Steema/BI/wiki/Creating-TDataItem-by-code)
+
 - [Data Cursor](https://github.com/Steema/BI/wiki/datacursor)
 
 ### 3rd Party support
