@@ -36,11 +36,9 @@ Please visit [SteeBI](http://www.steebi.com) website for more information about 
 
 ### Visualization:
 
--  [Charts](https://github.com/Steema/BI/wiki/bichart) 
+-  [Charts](https://github.com/Steema/BI/wiki/bichart)
 
--  Grids
-
--  Visualizer (automatic charts and grids)
+-  [Grids](https://github.com/Steema/BI/wiki/bigrid) 
    
 ### Algorithms and Statistics:
 

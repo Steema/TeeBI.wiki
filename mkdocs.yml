@@ -15,6 +15,7 @@ pages:
         - GEO data: StartingGuide/geodata.md
     - Visualization:
         - Charts: StartingGuide/bichart.md
+        - Grids: StartingGuide/bigrid.md
     - Algorithms and Statistics:
         - Machine-Learning: StartingGuide/machine-learning.md
         - Installing R and Python: Installing-R-and-Python.md
