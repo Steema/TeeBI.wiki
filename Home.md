@@ -1,4 +1,4 @@
-# Welcome to the SteeBI documentation
+# Welcome to TeeBI documentation
 
 ## For data analysts:
 
