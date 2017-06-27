@@ -11,7 +11,7 @@ When using the TStore.Load method from a client application pointing to a remote
 BIWeb then responds with a binary stream that is a mirror 100% of the stream persisted in the remote disk.
 
 
-![](https://github.com/Steema/BI/blob/master/docs/img/biweb.png)
+![](https://github.com/Steema/BI/blob/master/docs/img/biweb.png?raw=true)
 
 The default ip port for BIWeb is 15015.
 

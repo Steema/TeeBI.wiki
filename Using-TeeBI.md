@@ -16,7 +16,7 @@ To enable all user interfaces and design-time components to locate data (in high
 
 Under Windows, this is simply a registry entry that is automatically generated using the "Store Manager" editor dialog:
 
-![](https://github.com/Steema/BI/blob/master/docs/img/store_manager.png)
+![](https://github.com/Steema/BI/blob/master/docs/img/store_manager.png?raw=true)
 
 Here we have several stores, with the "local" store selected as "Default".
 
@@ -57,7 +57,7 @@ The Data Manager dialog allows adding data to a Store.
 
 Each data has a name that corresponds to the string parameter of `TStore.Load` method.
 
-![](https://github.com/Steema/BI/raw/master/docs/img/data_manager_steema.png)
+![](https://github.com/Steema/BI/raw/master/docs/img/data_manager_steema.png?raw=true)
 
 
 ### TBIDataSet

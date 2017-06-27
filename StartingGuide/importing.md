@@ -68,7 +68,7 @@ TDataItem.Create( TTypeProvider<TCustomer>.Create( MyCustomers ) ); // ORM mappi
 
 The Data Manager dialog (and all other dialogs) are available for both VCL and Firemonkey frameworks:
 
-![](https://github.com/Steema/BI/blob/master/docs/img/data_manager.png)
+![](https://github.com/Steema/BI/blob/master/docs/img/data_manager.png?raw=true)
 
 Different sources can be configured in the Data Manager, like:
 

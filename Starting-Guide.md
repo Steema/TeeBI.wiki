@@ -2,7 +2,7 @@
 
 ### For Delphi and C++
 
-![](https://github.com/Steema/BI/blob/master/docs/img/ide_header.png)
+![](https://github.com/Steema/BI/blob/master/docs/img/ide_header.png?raw=true)
 
 ## What is TeeBI ?
 

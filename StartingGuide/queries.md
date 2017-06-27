@@ -181,19 +181,19 @@ GroupBy items have several properties to customize them, like "layout":
 
 `ByCategory.Layout := TGroupByLayout.Rows;`
 
-![](https://github.com/Steema/BI/blob/master/docs/img/summary_rows_layout.png)
+![](https://github.com/Steema/BI/blob/master/docs/img/summary_rows_layout.png?raw=true)
 
 "Columns" layout will generate the output with a different column for each "Product Category":
 
 `ByCategory.Layout := TGroupByLayout.Columns;`
 
-![](https://github.com/Steema/BI/blob/master/docs/img/summary_columns_layout.png)
+![](https://github.com/Steema/BI/blob/master/docs/img/summary_columns_layout.png?raw=true)
 
 "Automatic" means TSummary will choose itself the "best" combination of "rows" and "columns" for each groupby, for example (using Year and Quarter groups) :
 
 `ByCategory.Layout := TGroupByLayout.Automatic;`
 
-![](https://github.com/Steema/BI/blob/master/docs/img/summary_automatic_layout.png)
+![](https://github.com/Steema/BI/blob/master/docs/img/summary_automatic_layout.png?raw=true)
 
 Automatic is the default layout setting.
 
@@ -231,7 +231,7 @@ Other properties of Histogram enable defining the minimum and maximum values for
 
 Histogram groupby on "UnitPrice":
 
-![](https://github.com/Steema/BI/blob/master/docs/img/summary_histogram.png)
+![](https://github.com/Steema/BI/blob/master/docs/img/summary_histogram.png?raw=true)
 
 
 ### Filtering data in Summaries:
