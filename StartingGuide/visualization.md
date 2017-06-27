@@ -52,7 +52,7 @@ At design-time, the BIGrid Data property can be changed in the Object Inspector,
 
 A feature of TBIGrid (beta note: VCL only) allows defining a formula to fill the grid cells interior with a color calculated using all cells of a given range.
 
-![](img\bigrid_colorizer.png)
+![](https://github.com/Steema/BI/blob/master/docs/img/bigrid_colorizer.png?raw=true)
 
 Several properties allow customizing the number of colors, changing the text font color for better readibility or inverting the formula.
 
