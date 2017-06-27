@@ -6,7 +6,7 @@ Note: TDataSelect implements the SQL language subset that does not involve aggre
 
 Aggregations are done using the [TSummary](https://github.com/Steema/BI/blob/master/src/delphi/BI.Summary.pas) class (see below).
 
-### Simple query examples:
+### Simple query examples
 
 ```delphi
 uses BI.DataSource;
