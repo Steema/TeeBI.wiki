@@ -30,3 +30,4 @@ pages:
         - IDEs and packages: StartingGuide/technical.md
 
 theme: material
+site_favicon: 'img/favicon.ico'
