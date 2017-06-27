@@ -8,6 +8,7 @@ A TDataCursor can also be used when exporting data (to JSON, XML, CSV, Excel, TD
 
 The TDataCursor "Loop" method sorts and filters data and traverses the resulting view, calling a user-defined procedure:
 
+```pascal
     uses BI.DataSource, BI.Arrays;
     var MyCursor : TDataCursor;
     MyCursor:= TDataCursor.Create;
@@ -19,11 +20,11 @@ The TDataCursor "Loop" method sorts and filters data and traverses the resulting
        begin
          WriteLn( Orders['ProductID'].DataToString( AIndex ) );
        end);
-    
+```
 
 This is equivalent to calculating the cursor "Index" and doing a "for" loop on the index:
 
-```
+```pascal
 var t : Integer;
 MyCursor.PrepareIndex;
 for t:=0 to High(MyCursor.Index) do

@@ -4,7 +4,7 @@ The low-level classes and features explained above, are used in "high-level" mod
 
 This allows non-code working with all TeeBI features, inside the ide at design-time, or at runtime in your own applications, or using the BIWeb server configuration dialogs.
 
-## Important concepts:
+## Important concepts
 
 ### Stores
 

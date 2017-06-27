@@ -1,12 +1,12 @@
 ## Technical notes
 
-### Supported IDEs:
+### Supported IDEs
 
 Due to heavy internal usage of record helper classes and other modern-Delphi language features, the minimum supported IDE is Idera/Embarcadero RAD Studio XE4 and FreePascal FPC v3.0.
 
 It might be possible to port TeeBI code to older IDE levels if there is enough developer demand.
 
-### Packages:
+### Packages
 
 Note:
 
@@ -18,7 +18,7 @@ The automatic recompilation copies the prepared dpk package sources into a "Sour
 
 Original packages are located at this folder:
 
-..\TeeBee\Sources\Packages
+..\TeeBI\Sources\Packages
 
 The core TeeBI units are included by default in a TeeBI.dpk package.
 
@@ -40,7 +40,7 @@ A similar package, SQLExprTeeBI, contains all SQLExpress units.
 
 The TeeBIAlgorithms package includes all units BI.Algorithm.* with the machine-learning and statistical classes.
 
-### TeeChart Lite or Pro:
+### TeeChart Lite or Pro
 
 The TBIChart control (VCL and Firemonkey) can be compiled in two different modes, depending on which TeeChart version is installed for a particular IDE.
 
@@ -48,12 +48,12 @@ Package names are: VCLChartTeeBI, VCLChartProTeeBI, FMXChartTeeBI and FMXChartPr
 
 The "Lite" TeeChart version is much less capable of visualizing data than the "Pro" version.
 
-```
+```pascal
 uses BI.FMX.Chart;
 BIChart1.BindTo( MyData );
 ```
 
-### Memory limits:
+### Memory limits
 
 A TMemory class provides several class functions:
 

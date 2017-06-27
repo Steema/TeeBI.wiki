@@ -34,7 +34,7 @@ A TDataItem can be displayed onto a BIGrid at runtime in different ways:
 
 -by setting the DataSource property linked to a BIDataset:
 
-```
+```pascal
 BIDataset1.Data:= MiDataItem;
 DataSource1.DataSet:= BIDataset1;
 BIGrid1.DataSource:=DataSource1;
@@ -54,7 +54,7 @@ A feature of TBIGrid (beta note: VCL only) allows defining a formula to fill the
 
 Several properties allow customizing the number of colors, changing the text font color for better readibility or inverting the formula.
 
-```
+```pascal
 uses BI.UI;
 var MyColors : TDataColorizer;
 MyColors.Data:= SumOfQuantity;  // <-- The selected TDataItem

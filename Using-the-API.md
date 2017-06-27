@@ -13,7 +13,7 @@ Firemonkey specific: `..\Sources\FMX`
 Optionally, folder containing algorithm-related sources: `..\Sources\Algorithms`
 
 
-### Simple demo:
+### Simple demo
 
 The following low-level features are included in a test project located inside the folder that contains this document:
 
@@ -28,7 +28,7 @@ The "Sample Data" folder contains a collection of popular datasets in different 
 These datasets are used by TeeBI demos and examples for many different purposes.
 
 
-### Class structure:
+### Class structure
 
 The main class in TeeBI is called:  "TDataItem"
 
@@ -53,9 +53,9 @@ An example project showing the different kind of structures that TDataItem can d
 
 
 
-### First sample:
+### First sample
 
-#### Creating a column (field):
+#### Creating a column (field)
 
 ```pascal
 uses BI.Data;  // <-- main unit
@@ -67,7 +67,7 @@ uses BI.Data;  // <-- main unit
   Numbers.Resize(1000);    // <-- number of elements (this simply resizes an internal array)
 ```
 
-### Filling data:
+### Filling data
 
 Data inside TDataItem lives in simple arrays, one array for each different data kind.
 
@@ -81,7 +81,7 @@ Note: It is currently not possible to use language "generics" to reduce all data
 
 This is the reason of having several XXXData array fields instead of just one Data array of generic type "T".
 
-### Creating a "grid" (table):
+### Creating a "grid" (table)
 
 ```pascal
 var Customers : TDataItem;
@@ -106,7 +106,7 @@ Customers['City'].TextData[0] :='Barcelona';
 Customers['Salary'].SingleData[0] := 123.45;
 ```
 
-### Creating a "list" (group of data):
+### Creating a "list" (group of data)
 
 ```pascal
 var Demo : TDataItem;
@@ -143,7 +143,7 @@ if Demo['Customers'].Items.Find( 'City' ) then
 ...
 ```
 
-### Persisting data:
+### Persisting data
 
 The BI.Persist.pas unit contains classes to save and load TDataItem instances to any TStream, or to a disk file.
 
@@ -180,7 +180,7 @@ The reason is: speed.  The data arrays, which can be potentially huge, can be lo
 
 This delay-load mechanism also applies to data loaded from a BIWeb server (explained later).
 
-### Data relationships:
+### Data relationships
 
 A very important feature in TDataItem is the ability to define "links" between data.
 
@@ -205,7 +205,7 @@ When importing data from databases or json/xml formats (see "Importing" later), 
 
 An special case of master-detail relationship is when a data in "table" mode is a detail of its parent. This allows embedding a detail dataset inside the same master table, instead of being the detail a separate table, something that happens for example when importing JSON array objects.
 
-### Missing data:
+### Missing data
 
 TDataItem maintains a list of "missing" values ("null" data) in the Missing property:
 

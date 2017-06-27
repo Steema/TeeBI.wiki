@@ -10,7 +10,7 @@ There is currently one plugin available using "Turbopower's LockBox", available 
 
 The code to use LockBox:
 
-```
+```pascal
 uses BI.UI, BI.Crypt.LockBox;
 TBILockBox.Cipher:= TBICipher.Blowfish;
 TBILockBox.SetKey('this is the secret key');
@@ -23,7 +23,7 @@ For custom encryption, the TCrypto class provides methods to encrypt/decrypt a S
 
 Example of String:
 
-```
+```pascal
 var Encrypted, Decrypted : String;
 Encrypted:= TCrypto.Encrypt('Hello');
 Decrypted:= TCrypto.Decrypt(Encrypted);

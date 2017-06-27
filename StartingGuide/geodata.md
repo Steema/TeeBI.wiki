@@ -4,7 +4,7 @@ The BIChart and BIVisualizer controls (when using the "Pro" version of TeeChart)
 
 This can be accomplished by using an internal "Geo" TDataItem, for example:
 
-```
+```pascal
 // Link our country name to Geo country name:
 MyData['Country'].Master := Geo['Countries']['Name'];
 ```

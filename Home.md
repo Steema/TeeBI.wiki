@@ -4,7 +4,7 @@
 
 Please visit [SteeBI](http://www.steebi.com) website for more information about TeeBI for non-developers.
 
-## For developers:
+## For developers
 
 ### Download Latest Version
 
@@ -18,7 +18,7 @@ Please visit [SteeBI](http://www.steebi.com) website for more information about 
 
 - [Installing TeeBI in Delphi IDE](https://github.com/Steema/BI/wiki/Installing-TeeBI)
 
-### Features:
+### Features
 
 -  [Importing data](https://github.com/Steema/BI/wiki/importing)
 
@@ -34,13 +34,13 @@ Please visit [SteeBI](http://www.steebi.com) website for more information about 
 
 -  [GEO data](https://github.com/Steema/BI/wiki/geodata)
 
-### Visualization:
+### Visualization
 
 -  [Charts](https://github.com/Steema/BI/wiki/bichart)
 
 -  [Grids](https://github.com/Steema/BI/wiki/bigrid) 
    
-### Algorithms and Statistics:
+### Algorithms and Statistics
 
 - [Machine-Learning](https://github.com/Steema/BI/wiki/machine-learning)
 

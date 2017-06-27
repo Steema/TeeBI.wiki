@@ -54,7 +54,7 @@ Query1.Distinct:=True;
 Query1.Filter:=TDataFilter.FromString(Customers,'Country<>"Mexico"');
 ```
 
-### Expressions:
+### Expressions
 
 "select ProductID, UnitPrice * ( UnitsInStock + UnitsOnOrder ) from Products"
 
@@ -157,7 +157,7 @@ When calculating percentages, the Percentage property can be set to Column, Row 
 
 The display format of percentage values in a BIGrid is controlled by the TBIDataset.PercentFormat property (default is "0.00%").
 
-### Notes:
+### Notes
 
 Count aggregation on "distinct" values is not currently supported.
 (equivalent to some SQL engines:  count(distinct "field") )
@@ -175,7 +175,7 @@ GroupBy items have several properties to customize them, like "layout":
 
 `ByCategory.Layout := TGroupByLayout.Automatic;  // <-- default is Automatic`
 
-### Layout styles:
+### Layout styles
 
 "Rows" layout generates a different row of data for each Category:
 
@@ -202,7 +202,7 @@ Expressions can also be used to "groupby", for example:
 
 `S.AddGroupBy(TDataExpression.FromString(Customers,'Length(CompanyName)'));`
 
-### Date time groups:
+### Date time groups
 
 When using date-time data for grouping, we can specify which part of the date-time we need:
 
@@ -212,7 +212,7 @@ Any groupby can be duplicated in the same summary, so we can for example display
 
 `S.AddGroupBy( Orders['OrderDate'] ).DateOptions.Part := TDateTimePart.Year;`
 
-### Numeric groups:
+### Numeric groups
 
 When using "continous" data such as float or integer values, TSummary can be configured to group results using an "histogram":
 
@@ -234,7 +234,7 @@ Histogram groupby on "UnitPrice":
 ![](https://github.com/Steema/BI/blob/master/docs/img/summary_histogram.png?raw=true)
 
 
-### Filtering data in Summaries:
+### Filtering data in Summaries
 
 The TSummary class includes two different data filters:
 

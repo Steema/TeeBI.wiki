@@ -1,4 +1,4 @@
-## List of 3rd party products that can be used with TeeBI:
+## List of 3rd party products that can be used with TeeBI
 
 [TMS FlexCel](https://www.tmssoftware.com/site/flexcel.asp) Copyright © 1995 - 2016 TMS Software v4.0
 
@@ -21,7 +21,7 @@
 [microOLAP MySQL](https://www.microolap.com/) Copyright © 2000—2016 MicroOLAP Technologies LTD
 
 
-## Statistical and machine-learning libraries:
+## Statistical and machine-learning libraries
 
 [R Language](https://www.r-project.org/) © The R Foundation.
 

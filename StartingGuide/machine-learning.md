@@ -23,7 +23,7 @@ In this case of a TDecisionTree, the algorithm output is a tree of nodes that ca
 Memo1.Lines:= GetTreeRules( Tree.Root );
 ```
 
-## R integration:
+## R integration
 
 R is a free language ecosystem for statistical computing and machine-learning.
 
@@ -40,7 +40,7 @@ The other way (much better) is using native direct access to R dll using the opa
 <https://github.com/SigmaSciences/opaR>
 
 
-## Python / Scikit-learn integration:
+## Python / Scikit-learn integration
 
 Similar to above R integration, the BI.Plugins.Python.pas unit contains classes to interact with Python.
 

@@ -16,7 +16,7 @@ These units are located in the [Sources\Algorithms](https://github.com/Steema/BI
 
   Download opaR from [this link](https://github.com/SigmaSciences/opaR)
 
-  - opaR depends on two additional libraries that should also donwloaded:
+  - opaR depends on two additional libraries that should also downloaded:
 
     [Spring4D](https://bitbucket.org/sglienke/spring4d)
 
