@@ -1,6 +1,6 @@
 site_name: TeeBI Documentation
 pages:
-    - Home: index.md
+    - Index: index.md
     - Starting Guide:
         - Introduction: Starting-Guide.md
         - Using TeeBI without programming: Using-TeeBI.md
