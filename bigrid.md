@@ -1,6 +1,4 @@
-## Visualizing data
-
-### Grids
+## Grids
 
 Any TDataItem (and its children items, sub-items and master-detail related data items) can be visualized using a "grid" control.
 
@@ -48,7 +46,7 @@ BIGrid1.DataSource:=DataSource1;
 
 At design-time, the BIGrid Data property can be changed in the Object Inspector, using the Data Manager dialog to select the desired store (local or remote), and the data item to visualize.
 
-### Grid Colorizer
+## Grid Colorizer
 
 A feature of TBIGrid (beta note: VCL only) allows defining a formula to fill the grid cells interior with a color calculated using all cells of a given range.
 
