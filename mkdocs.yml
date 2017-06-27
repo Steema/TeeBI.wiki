@@ -15,6 +15,7 @@ pages:
         - Charts: StartingGuide/bichart.md
     - Algorithms and Statistics:
         - Machine-Learning: StartingGuide/machine-learning.md
+        - Installing R and Python: Installing-R-and-Python.md
         - Statistics: StartingGuide/statistics.md
     - Using the API:
         - Low level classes: Using-the-API.md

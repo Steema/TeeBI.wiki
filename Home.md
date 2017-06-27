@@ -42,6 +42,8 @@ Please visit [SteeBI](http://www.steebi.com) website for more information about 
 
 - [Machine-Learning](https://github.com/Steema/BI/wiki/machine-learning)
 
+- [Installing R and Python](https://github.com/Steema/BI/wiki/Installing-R-and-Python)
+
 - [Statistics](https://github.com/Steema/BI/wiki/statistics)
 
 ### Using the API
