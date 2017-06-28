@@ -12,7 +12,9 @@ TBICSV attempts to identify some details in the CSV content in an automatic way.
 
   Custom delimiter can also be specified:
 
-  `var CSV : TBICSV;  CSV.Delimiter:= '|'`
+```pascal
+var CSV : TBICSV;  CSV.Delimiter:= '|'
+```
 
 * Quote
 
@@ -22,13 +24,17 @@ TBICSV attempts to identify some details in the CSV content in an automatic way.
 
   Custom quote character can also be specified:
 
-  `var CSV : TBICSV; CSV.Quote:= '"';`
+```pascal
+var CSV : TBICSV; CSV.Quote:= '"';`
+```
 
 * Header
 
   TBICSV automatically tests if the first lines of CSV content can be considered the "header" text that contains the name of the CSV fields.
 
-  `CSV.Header.Headers:= TTextHeaders.Yes; // Auto, Yes, No`
+```pascal
+CSV.Header.Headers:= TTextHeaders.Yes; // Auto, Yes, No`
+```
 
 * Decimal separator
 
