@@ -118,17 +118,23 @@ A "measure" is an aggregation operation on a data item (like Sum, Average, Min, 
 
 We can add as many measures we wish, and each measure can be applied to a simple data column, like:
 
-`S.AddMeasure(  Orders['Quantity'], TAggregate.Sum );`
+```delphi
+S.AddMeasure(  Orders['Quantity'], TAggregate.Sum );
+```
 
 or an expression can be used to obtain the summarized input:
 
-`S.AddMeasure(TDataExpression.FromString(Orders,'Quantity * Products.UnitPrice'),TAggregate.Sum);`
+```delphi
+S.AddMeasure(TDataExpression.FromString(Orders,'Quantity * Products.UnitPrice'),TAggregate.Sum);
+```
 
 Note in the above line of code, the "Products.UnitPrice" refers to another column in another TDataItem table.
 
 TSummary automatically handles data relationships, provided we have the correct Master->Detail link property configured, in this case:
 
-`Orders['ProductID]'.Master := Products['ProductID'];`
+```delphi
+Orders['ProductID]'.Master := Products['ProductID'];
+```
 
 Another internal feature of TSummary is the automatic on-demand generation of "indexes". Indexes are required to quickly search related data items, sort columns, etc.
 
@@ -141,17 +147,23 @@ MyMeasure:= S.AddMeasure(...);
 
 TMeasure has two extra properties:
 
-`MyMeasure.Missing.AsZero := True;   // <-- default value is False`
+```delphi
+MyMeasure.Missing.AsZero := True;   // <-- default value is False
+```
 
 When AsZero is True, aggregations will consider missing (null) values as zeroes instead of skipping them.
 
 Another measure property is "Calculation":
 
-`MyMeasure.Calculation.Percentage := TCalculationPercentage.Column;  // <-- default is "None"`
+```delphi
+MyMeasure.Calculation.Percentage := TCalculationPercentage.Column;  // <-- default is "None"
+```
 
 The "Calculation" property determines if the measure output values should be converted to "Percentages", and / or if values should be accumulated or substracted to obtain "running totals".
 
-`MyMeasure.Calculation.Running := TCalculationRunning.Cumulative;`
+```delphi
+MyMeasure.Calculation.Running := TCalculationRunning.Cumulative;
+```
 
 When calculating percentages, the Percentage property can be set to Column, Row or Total to distribute 100% percentages by columns, rows or by "grand total" respectively.
 
@@ -173,44 +185,57 @@ When using groups, all the measures will be calculated separately for each item 
 
 GroupBy items have several properties to customize them, like "layout":
 
-`ByCategory.Layout := TGroupByLayout.Automatic;  // <-- default is Automatic`
+```delphi
+ByCategory.Layout := TGroupByLayout.Automatic;  // <-- default is Automatic
+```
 
 ### Layout styles
 
 "Rows" layout generates a different row of data for each Category:
 
-`ByCategory.Layout := TGroupByLayout.Rows;`
+```delphi
+ByCategory.Layout := TGroupByLayout.Rows;
+```
 
 ![](https://github.com/Steema/BI/blob/master/docs/img/summary_rows_layout.png?raw=true)
 
 "Columns" layout will generate the output with a different column for each "Product Category":
 
-`ByCategory.Layout := TGroupByLayout.Columns;`
+```delphi
+ByCategory.Layout := TGroupByLayout.Columns;
+```
 
 ![](https://github.com/Steema/BI/blob/master/docs/img/summary_columns_layout.png?raw=true)
 
 "Automatic" means TSummary will choose itself the "best" combination of "rows" and "columns" for each groupby, for example (using Year and Quarter groups) :
 
-`ByCategory.Layout := TGroupByLayout.Automatic;`
+```delphi
+ByCategory.Layout := TGroupByLayout.Automatic;
+```
 
 ![](https://github.com/Steema/BI/blob/master/docs/img/summary_automatic_layout.png?raw=true)
 
 Automatic is the default layout setting.
 
-
 Expressions can also be used to "groupby", for example:
 
-`S.AddGroupBy(TDataExpression.FromString(Customers,'Length(CompanyName)'));`
+```delphi
+S.AddGroupBy(TDataExpression.FromString(Customers,'Length(CompanyName)'));
+```
 
 ### Date time groups
 
 When using date-time data for grouping, we can specify which part of the date-time we need:
 
-`S.AddGroupBy( Orders['OrderDate'] ).DateOptions.Part := TDateTimePart.Month;`
+```delphi
+S.AddGroupBy( Orders['OrderDate'] ).DateOptions.Part := TDateTimePart.Month;
+```
 
 Any groupby can be duplicated in the same summary, so we can for example display results grouped by "Month" and by "Year":
 
-`S.AddGroupBy( Orders['OrderDate'] ).DateOptions.Part := TDateTimePart.Year;`
+```delphi
+S.AddGroupBy( Orders['OrderDate'] ).DateOptions.Part := TDateTimePart.Year;
+```
 
 ### Numeric groups
 
@@ -242,7 +267,9 @@ One is using the Filter property, which is an expression used identically as in 
 
 For example, in the above code that aggregates Orders quantities, we can select only the Order rows that belong to a Customer's Country:
 
-`S.Filter:= TDataExpression.FromString(Customers, 'Country = "Mexico" ');`
+```delphi
+S.Filter:= TDataExpression.FromString(Customers, 'Country = "Mexico" ');
+```
 
 The other one is the Having property, equivalent to the SQL language clause with the same name. This is also an expression like Filter, but its used to select aggregations after the summary has finished calculating everything.
 
