@@ -8,29 +8,33 @@ The default Grid control used to display data is the VCL TDBGrid and the Firemon
 
 Other grid controls can be easily selected, currently being:
 
--JVCL Grid ( http://jvcl.delphi-jedi.org )
--SMDBGrid (VCL  http://www.scalabium.com/smdbgrid.htm )
--TMS Grid for Firemonkey (http://www.tmssoftware.com )
--Woll2Woll FirePower grid (http://www.woll2woll.com )
+- JVCL Grid ( http://jvcl.delphi-jedi.org )
+- SMDBGrid (VCL  http://www.scalabium.com/smdbgrid.htm )
+- TMS Grid for Firemonkey (http://www.tmssoftware.com )
+- Woll2Woll FirePower grid (http://www.woll2woll.com )
 
 The TBIGrid container control is configured by default to enable sorting and filtering by mouse-clicking the grid column headers, using the standard VCL and FMX grid controls included in Delphi.
 
 Other grids might support more advanced features, accessible via this property:
 
-```
+```pascal
 var JGrid : TJVDBGrid;
 JGrid := BIGrid1.Plugin.GetControl as TJVDBGrid;
 ```
 
 Selecting a grid is done by setting the Plugin property, for example:
 
-`BIGrid1.Plugin := TBIJVCLGridPlugin.Create(BIGrid1);`
+```pascal
+BIGrid1.Plugin := TBIJVCLGridPlugin.Create(BIGrid1);
+```
 
 A TDataItem can be displayed onto a BIGrid at runtime in different ways:
 
 -by setting the Data property:
 
-`BIGrid1.Data := MyDataItem;`
+```pascal
+BIGrid1.Data := MyDataItem;
+```
 
 -by setting the DataSource property linked to a BIDataset:
 
@@ -42,7 +46,9 @@ BIGrid1.DataSource:=DataSource1;
 
 -Calling the BIGrid BindTo method:
 
-`BIGrid1.BindTo(MyDataItem);`
+```pascal
+BIGrid1.BindTo(MyDataItem);
+```
 
 At design-time, the BIGrid Data property can be changed in the Object Inspector, using the Data Manager dialog to select the desired store (local or remote), and the data item to visualize.
 
@@ -70,7 +76,3 @@ MyColors.Colors.Add(1,TAlphaColors.Darkblue);
 ```
 
 For each "colorizer", the minimum and maximum values of the Data item will be calculated and then each cell value determines the interpolated color used to fill the cell.
-
-
-
-
