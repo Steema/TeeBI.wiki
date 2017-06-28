@@ -46,6 +46,6 @@ For example, a huge 3GB CSV file containing 1 billion cells (150k rows by 7k col
 
 However, after the data has been imported and saved to TeeBI native binary format, the same file takes only 9 seconds to load.
 
-Note: 
+Note:
 
 Parallelization is not currently used on the import phase.
