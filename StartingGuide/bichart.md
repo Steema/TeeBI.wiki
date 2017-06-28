@@ -10,13 +10,14 @@ There are two ways to visualize data in graphical format.
 
 One is using the TBIChart control, for example:
 
-`BIChart1.Data := MyData; // <-- TDataItem object`
-
+```pascal
+BIChart1.Data := MyData; // <-- TDataItem object`
+```
 
 The other way, more advanced, is using the TBIVisualizer control.
 
 This control will automatically detect the data structure and choose by default the most appropiate controls to display data.
 
-
-`BIVisualizer1.Data := MyData; // <-- TDataItem object`
-
+```pascal
+BIVisualizer1.Data := MyData; // <-- TDataItem object`
+```
