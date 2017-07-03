@@ -72,7 +72,7 @@ Please visit [SteeBI](http://www.steebi.com) website for more information about 
  
 ### API Reference
 
-- [Delphi API Reference](http://docs.steebi.com/vclfmx/docs/Docs/API_Reference/Doc/Html/)
+- [Delphi API Reference](http://teechart.net/docs/teebi/lib/)
 
 - [Delphi Unit Interfaces](https://github.com/Steema/BI/tree/master/src/delphi) (VCL and Firemonkey)
 
