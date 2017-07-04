@@ -1,14 +1,8 @@
 # Welcome to TeeBI documentation
 
-## For data analysts
-
-Please visit [SteeBI](http://www.steebi.com) website for more information about TeeBI for non-developers.
-
-## For developers
-
 ### Download Latest Version
 
-[Click here](http://www.steebi.com/files/code/beta/vcl_fmx/) to download the latest full TeeBI source code, recompile tool, BIWeb server and demos.
+[Click here](https://www.steema.com/product/teebi) to download the latest full TeeBI source code, recompile tool, BIWeb server and demos.
 
 ### Starting Guide
 
