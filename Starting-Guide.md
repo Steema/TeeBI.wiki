@@ -16,7 +16,7 @@ Basic [summary](https://github.com/Steema/BI/wiki/queries) features like filteri
 
 [Integrations](https://github.com/Steema/BI/wiki/Installing-R-and-Python) with the "R" language and Python's frameworks like Scikit-learn provide an easy way to use TeeBI data with [statistical](https://github.com/Steema/BI/wiki/statistics) and machine-learning algorithms from a common Delphi-style set of classes and components, without requiring to write R or Python scripts.
 
-Data visualization is delivered by TBIGrid, [TBIChart](https://github.com/Steema/BI/wiki/bichart) and TBIVisualizer controls, both for VCL and Firemonkey, that can automatically display data and summary outputs with no coding required.
+Data visualization is delivered by [TBIGrid](https://github.com/Steema/BI/wiki/bigrid), [TBIChart](https://github.com/Steema/BI/wiki/bichart) and TBIVisualizer controls, both for VCL and Firemonkey, that can automatically display data and summary outputs with no coding required.
 
 A TBIDataset component links to any data object using a simple Data property. TBIDataset can be used like another TDataset both at design-time and run-time.
 
