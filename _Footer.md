@@ -1,1 +1,1 @@
-[SteeBI web site](www.steebi.com)
+[TeeBI web site](www.steema.com)
