@@ -1,1 +1,1 @@
-[TeeBI web site](http://www.steema.com)
+[TeeBI web site](http://www.steema.com/product/teebi)
