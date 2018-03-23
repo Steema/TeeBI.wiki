@@ -1,10 +1,10 @@
 ## Queries
 
-The TDataSelect class creates new TDataItem objects from other data and expressions, in a similar way to the SQL query language.
+The `TDataSelect` class creates new `TDataItem` objects from other data and expressions, in a similar way to the SQL query language.
 
-Note: TDataSelect implements the SQL language subset that does not involve aggregations (sum, count, min, max, average) or "group by" consolidations.
+Note: `TDataSelect` implements the SQL language subset that does not involve aggregations (sum, count, min, max, average) or "group by" consolidations.
 
-Aggregations are done using the [TSummary](https://github.com/Steema/BI/blob/master/src/delphi/BI.Summary.pas) class (see below).
+Aggregations are done using the `TSummary` class (see below).
 
 ### Simple query examples
 
@@ -33,8 +33,10 @@ Query1.Max:=5;
 
 Selecting data from different tables does not require specifying the "from" and "where" SQL clauses as TeeBI knows the relationships between them:
 
-"select Customers.CompanyName, ShipVia, Shippers.CompanyName from Orders, Customers, Shippers
-where Customers.CustomerID=Orders.CustomerID and Shippers.ShipperID=Orders.ShipVia"
+```sql
+select Customers.CompanyName, ShipVia, Shippers.CompanyName from Orders, Customers, Shippers
+where Customers.CustomerID=Orders.CustomerID and Shippers.ShipperID=Orders.ShipVia
+```
 
 ```delphi
 Query1.Add(Customers['CompanyName']);
@@ -42,10 +44,12 @@ Query1.Add(Orders['ShipVia']);
 Query1.Add(Shippers['CompanyName']);
 ```
 
-TDataSelect includes also a Filter expression property (equivalent to SQL "where"):
+`TDataSelect` includes also a Filter expression property (equivalent to SQL "where"):
 
-"select distinct Country from Customers
+```sql
+select distinct Country from Customers
 where Country <> "Mexico" order by Country"
+```
 
 ```delphi
 Query1.Add(Customers['Country']);
@@ -56,7 +60,9 @@ Query1.Filter:=TDataFilter.FromString(Customers,'Country<>"Mexico"');
 
 ### Expressions
 
-"select ProductID, UnitPrice * ( UnitsInStock + UnitsOnOrder ) from Products"
+```sql
+select ProductID, UnitPrice * ( UnitsInStock + UnitsOnOrder ) from Products
+```
 
 ```delphi
 Query1.Add(Products['ProductID']);
@@ -65,21 +71,20 @@ Query1.Add(Products,'UnitPrice * (UnitsInStock+UnitsOnOrder)');
 
 There are two ways to use query objects.
 
-One way is executing a query calling the "Calculate" function, which returns a new TDataItem with the query results:
+One way is executing a query calling the "Calculate" function, which returns a new `TDataItem` with the query results:
 
 ```delphi
 BIGrid1.Data := Query1.Calculate;
 ```
 
-Another is using the query object as a "provider" for another TDataItem:
+Another is using the query object as a "provider" for another `TDataItem`:
 
 ```delphi
 var MyData : TDataItem;
 MyData := TDataItem.Create(Query1);
 ```
 
-
-Notes about SQL support:
+### Notes about SQL support:
 
 The default SQL "join" mode is "inner" (intersection). Additional join modes (left, right, full outer) and the SQL "union" modes will be provided in future releases.
 
@@ -90,7 +95,7 @@ The SQL "top" (or "limit") clause can only be specified as integer number of row
 
 ## Summary
 
-Another key class in TeeBI is the TSummary class, that is more or less equivalent to an "SQL query".
+Another key class in TeeBI is the `TSummary` class, that is more or less equivalent to an "SQL query".
 
 ```delphi
 uses BI.Summary;
@@ -98,7 +103,7 @@ var S : TSummary;
 S:= TSummary.Create;
 ```
 
-Similar to TDataSelect queries, when "executing" a TSummary, the resulting output is just another instance of a TDataItem:
+Similar to `TDataSelect` queries, when "executing" a `TSummary`, the resulting output is just another instance of a `TDataItem`:
 
 ```delphi
 var Output : TDataItem;
@@ -107,7 +112,7 @@ Output:= S.Calculate;
 
 The "Output" data can be persisted, used anywhere else (grids, charts, etc), and it can even participate in another summary (nested queries).
 
-"Output" can also be sorted and filtered using a TDataCursor like explained in the above pages.
+"Output" can also be sorted and filtered using a `TDataCursor` like explained in the above pages.
 
 A Summary needs at least one of these two things to generate an output:
 
@@ -128,53 +133,53 @@ or an expression can be used to obtain the summarized input:
 S.AddMeasure(TDataExpression.FromString(Orders,'Quantity * Products.UnitPrice'),TAggregate.Sum);
 ```
 
-Note in the above line of code, the "Products.UnitPrice" refers to another column in another TDataItem table.
+Note in the above line of code, the `Products.UnitPrice` refers to another column in another `TDataItem` table.
 
-TSummary automatically handles data relationships, provided we have the correct Master->Detail link property configured, in this case:
+`TSummary` automatically handles data relationships, provided we have the correct Master->Detail link property configured, in this case:
 
 ```delphi
 Orders['ProductID]'.Master := Products['ProductID'];
 ```
 
-Another internal feature of TSummary is the automatic on-demand generation of "indexes". Indexes are required to quickly search related data items, sort columns, etc.
+Another internal feature of `TSummary` is the automatic on-demand generation of "indexes". Indexes are required to quickly search related data items, sort columns, etc.
 
-The AddMeasure method returns an instance of a TMeasure object:
+The `AddMeasure` method returns an instance of a `TMeasure` object:
 
 ```delphi
 var MyMeasure: TMeasure;
 MyMeasure:= S.AddMeasure(...);
 ```
 
-TMeasure has two extra properties:
+`TMeasure` has two extra properties:
 
 ```delphi
 MyMeasure.Missing.AsZero := True;   // <-- default value is False
 ```
 
-When AsZero is True, aggregations will consider missing (null) values as zeroes instead of skipping them.
+When `AsZero` is `True`, aggregations will consider missing (null) values as zeroes instead of skipping them.
 
-Another measure property is "Calculation":
+Another measure property is `Calculation`:
 
 ```delphi
 MyMeasure.Calculation.Percentage := TCalculationPercentage.Column;  // <-- default is "None"
 ```
 
-The "Calculation" property determines if the measure output values should be converted to "Percentages", and / or if values should be accumulated or substracted to obtain "running totals".
+The `Calculation` property determines if the measure output values should be converted to "Percentages", and / or if values should be accumulated or substracted to obtain "running totals".
 
 ```delphi
 MyMeasure.Calculation.Running := TCalculationRunning.Cumulative;
 ```
 
-When calculating percentages, the Percentage property can be set to Column, Row or Total to distribute 100% percentages by columns, rows or by "grand total" respectively.
+When calculating percentages, the `Percentage` property can be set to Column, Row or Total to distribute 100% percentages by columns, rows or by "grand total" respectively.
 
-The display format of percentage values in a BIGrid is controlled by the TBIDataset.PercentFormat property (default is "0.00%").
+The display format of percentage values in a BIGrid is controlled by the `TBIDataset.PercentFormat` property (default is "0.00%").
 
 ### Notes
 
 Count aggregation on "distinct" values is not currently supported.
 (equivalent to some SQL engines:  count(distinct "field") )
 
-The other part of a TSummary are "groupby" definitions:
+The other part of a `TSummary` are "groupby" definitions:
 
 ```delphi
 var ByCategory  : TGroupBy;
@@ -191,7 +196,7 @@ ByCategory.Layout := TGroupByLayout.Automatic;  // <-- default is Automatic
 
 ### Layout styles
 
-"Rows" layout generates a different row of data for each Category:
+`Rows` layout generates a different row of data for each Category:
 
 ```delphi
 ByCategory.Layout := TGroupByLayout.Rows;
@@ -199,7 +204,7 @@ ByCategory.Layout := TGroupByLayout.Rows;
 
 ![](https://github.com/Steema/BI/blob/master/docs/img/summary_rows_layout.png?raw=true)
 
-"Columns" layout will generate the output with a different column for each "Product Category":
+`Columns` layout will generate the output with a different column for each "Product Category":
 
 ```delphi
 ByCategory.Layout := TGroupByLayout.Columns;
@@ -207,7 +212,7 @@ ByCategory.Layout := TGroupByLayout.Columns;
 
 ![](https://github.com/Steema/BI/blob/master/docs/img/summary_columns_layout.png?raw=true)
 
-"Automatic" means TSummary will choose itself the "best" combination of "rows" and "columns" for each groupby, for example (using Year and Quarter groups) :
+`Automatic` means `TSummary` will choose itself the "best" combination of "rows" and "columns" for each groupby, for example (using Year and Quarter groups) :
 
 ```delphi
 ByCategory.Layout := TGroupByLayout.Automatic;
@@ -215,7 +220,7 @@ ByCategory.Layout := TGroupByLayout.Automatic;
 
 ![](https://github.com/Steema/BI/blob/master/docs/img/summary_automatic_layout.png?raw=true)
 
-Automatic is the default layout setting.
+`Automatic` is the default layout setting.
 
 Expressions can also be used to "groupby", for example:
 
@@ -239,7 +244,7 @@ S.AddGroupBy( Orders['OrderDate'] ).DateOptions.Part := TDateTimePart.Year;
 
 ### Numeric groups
 
-When using "continous" data such as float or integer values, TSummary can be configured to group results using an "histogram":
+When using "continous" data such as float or integer values, `TSummary` can be configured to group results using an "histogram":
 
 ```delphi
 var ByPrice: TGroupBy;
@@ -261,9 +266,9 @@ Histogram groupby on "UnitPrice":
 
 ### Filtering data in Summaries
 
-The TSummary class includes two different data filters:
+The `TSummary` class includes two different data filters:
 
-One is using the Filter property, which is an expression used identically as in TBIDataset or TDataCursor: before calculating the summary aggregations, the Filter expression is evaluated, row by row, and only considers rows that pass the filter.
+One is using the Filter property, which is an expression used identically as in `TBIDataset` or `TDataCursor`: before calculating the summary aggregations, the Filter expression is evaluated, row by row, and only considers rows that pass the filter.
 
 For example, in the above code that aggregates Orders quantities, we can select only the Order rows that belong to a Customer's Country:
 
@@ -284,7 +289,7 @@ S.AddGroupBy( Categories['CategoryName'] );
 BIGrid1.Data:= S.Calculate;
 ```
 
-Note: A summary can also be used at design-time in high-level mode, clicking the "Data" property of a TBIDataSet, TBIGrid or TBIChart in the Object Inspector.
+Note: A summary can also be used at design-time in high-level mode, clicking the "Data" property of a `TBIDataSet`, `TBIGrid` or `TBIChart` in the Object Inspector.
 
 A design-time editor dialog provides a user interface to define the summary properties and preview the output.
 
