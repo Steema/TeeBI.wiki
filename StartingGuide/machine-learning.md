@@ -1,3 +1,8 @@
+# WARNING: DEPRECATED FEATURE
+## Python and R integrations, and algorithms, are no longer supported.
+
+---
+
 ## Machine Learning Algorithms
 
 Included in TeeBI are two native algorithms developed in Delphi language, with more to come:
