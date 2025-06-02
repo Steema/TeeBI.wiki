@@ -6,15 +6,13 @@
 
 ## What is TeeBI ?
 
-TeeBI is a performance-oriented API (component library) to enable data gathering, processing and optionally interacting with machine-learning algorithms.
+TeeBI is a performance-oriented API (component library) to enable data gathering, processing and visualization.
 
 Data can be created manually by code, or it can be automatically [imported](https://github.com/Steema/BI/wiki/importing) from many different sources and formats, like databases, files as [csv](https://github.com/Steema/BI/wiki/Importing-CSV-data), json, xml, Excel, etc both by code or using editor dialogs.
 
 Data can be optionally persisted to native binary files that provide ultra-fast access, as each column or field is directly stored from a simple array in a single operation. Millions of rows take few instants to load, sort, aggregate or traverse.
 
 Basic [summary](https://github.com/Steema/BI/wiki/queries) features like filtering, sorting, expressions, aggregations and multiple group-by consolidations can be done using simple classes and/or visual editor dialogs. No sql is required, but it is supported.
-
-[Integrations](https://github.com/Steema/BI/wiki/Installing-R-and-Python) with the "R" language and Python's frameworks like Scikit-learn provide an easy way to use TeeBI data with [statistical](https://github.com/Steema/BI/wiki/statistics) and machine-learning algorithms from a common Delphi-style set of classes and components, without requiring to write R or Python scripts.
 
 Data visualization is delivered by [TBIGrid](https://github.com/Steema/BI/wiki/bigrid), [TBIChart](https://github.com/Steema/BI/wiki/bichart) and TBIVisualizer controls, both for VCL and Firemonkey, that can automatically display data and summary outputs with no coding required.
 
