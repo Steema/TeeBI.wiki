@@ -1,3 +1,7 @@
+# WARNING: DEPRECATED FEATURE
+
+---
+
 ## Instructions to enable R and Python support
 
 TeeBI includes several units that implement "algorithms" (statistical and machine-learning) using the R Language and Python Scikit-Learn runtimes.
