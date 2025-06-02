@@ -38,8 +38,6 @@ A special package, FireDACTeeBI, contains all FireDAC-related units.
 
 A similar package, SQLExprTeeBI, contains all SQLExpress units.
 
-The TeeBIAlgorithms package includes all units BI.Algorithm.* with the machine-learning and statistical classes.
-
 ### TeeChart Lite or Pro
 
 The `TBIChart` control (VCL and Firemonkey) can be compiled in two different modes, depending on which TeeChart version is installed for a particular IDE.
