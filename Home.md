@@ -60,7 +60,7 @@
 
 - [Delphi API Reference](http://teechart.net/docs/teebi/lib/)
 
-- [Delphi Unit Interfaces](https://github.com/Steema/BI/tree/master/src/delphi) (VCL and Firemonkey)
+- [Delphi Source Code](https://github.com/Steema/BI/tree/master/sources) (VCL and Firemonkey)
 
 ### DEPRECATED FEATURES
 
