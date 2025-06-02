@@ -1,9 +1,5 @@
 # Welcome to TeeBI documentation
 
-### Download Latest Version
-
-[Click here](https://www.steema.com/product/teebi) to download the latest full TeeBI source code, recompile tool, BIWeb server and demos.
-
 ### Starting Guide
 
 - [Introduction](https://github.com/Steema/BI/wiki/Starting-Guide)
@@ -34,11 +30,7 @@
 
 -  [Grids](https://github.com/Steema/BI/wiki/bigrid) 
    
-### Algorithms and Statistics
-
-- [Machine-Learning](https://github.com/Steema/BI/wiki/machine-learning)
-
-- [Installing R and Python](https://github.com/Steema/BI/wiki/Installing-R-and-Python)
+### Statistics
 
 - [Statistics](https://github.com/Steema/BI/wiki/statistics)
 
@@ -69,4 +61,10 @@
 - [Delphi API Reference](http://teechart.net/docs/teebi/lib/)
 
 - [Delphi Unit Interfaces](https://github.com/Steema/BI/tree/master/src/delphi) (VCL and Firemonkey)
+
+### DEPRECATED FEATURES
+
+- [Machine-Learning](https://github.com/Steema/BI/wiki/machine-learning)
+
+- [Installing R and Python](https://github.com/Steema/BI/wiki/Installing-R-and-Python)
 
