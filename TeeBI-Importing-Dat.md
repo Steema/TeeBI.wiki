@@ -1,12 +1,24 @@
 ## Importing data
 
+Data from many different sources can be imported into TeeBI TDataItem variables.
+Sources include files, strings (Memo1.Lines), Dataset components, etc, etc.
+
+See the 
+
+This can be done by code (see examples below) and also at design-time using the Data Manager dialog.
+
+The Data Manager dialog enables creating "Stores" (which are simply folders in your disks).
+
+One "Store" has a name and a folder where all data files will be preserved.
+Then you can refer to a store name by code, or without coding at design-time using the Data Selector dialog.
+
 Each "store" has a list of available "data" that has been imported or saved into it.
 
 Data can be imported from different sources (files, databases, etc) into a common format (TDataItem class), and optionally persisted to local disk files in binary format for fast saving and loading.
 
-Each data consists of the following files:
+When data is saved into a Store, it consists of the following files:
 
-### mydata.def
+### mydata.def   (optional)
 
 The *.def file is optional. It is only created and used when manually importing data using the Data Manager editor.
 
@@ -30,7 +42,7 @@ The TDataPersistence class (in [BI.Persist](https://github.com/Steema/BI/blob/ma
 
 The "Data Manager" editor dialog, usable at design-time and run-time, allows adding/removing data items and configuring them to import and persist the data.
 
-Importing data can also be done at run-time without the Data Manager editor, for example, importing an XML file:
+Importing data can also be done by code at run-time without the Data Manager editor, for example, importing an XML file:
 
 ```pascal
 uses BI.Data.XML;
