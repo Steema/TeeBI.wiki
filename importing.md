@@ -3,7 +3,7 @@
 Data from many different sources can be imported into TeeBI TDataItem variables.
 Sources include files, strings (Memo1.Lines), Dataset components, etc, etc.
 
-See the 
+See the [Importing Demo](https://github.com/Steema/TeeBI/tree/master/demos/delphi/vcl/Import) example.
 
 This can be done by code (see examples below) and also at design-time using the Data Manager dialog.
 
